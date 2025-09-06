@@ -1,0 +1,43 @@
+# C# files
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / Rider user settings
+*.user
+*.suo
+*.sln.user
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.csproj.user
+
+# Rider files
+.idea/
+
+# Other
+*.dbmdl
+*.mtx
+*.publish.xml
+
+# Secrets
+appsettings.Development.json
+
+# Tooling
+*.Include.cache
+*.DotSettings.user
+
+# Test results
+*.trx
+*.coverlet.json

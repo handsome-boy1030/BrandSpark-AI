@@ -1,0 +1,67 @@
+@MyAiChatApp.Backend_HostAddress = http://localhost:5241
+
+GET {{MyAiChatApp.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###询问
+### 3. 调用受保护的聊天接口 (携带 Token)
+POST {{baseUrl}}/api/chat
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6ImFkbWluMSIsImp0aSI6IjFlYjAzMzUwLTgyNjMtNDk3ZS04Yjg2LTk1ZGY2ZWM3M2Q4NyIsIm5iZiI6MTc1MjEzMDEzOCwiZXhwIjoxNzUyMTMzNzM4LCJpYXQiOjE3NTIxMzAxMzgsImlzcyI6Ik15QWlDaGF0QXBwIiwiYXVkIjoiTXlBaUNoYXRBcHBVc2VycyJ9.y77z4sUU6esIRxe_DjlEtkOLWwbsy4xInC1qhMqoFlc
+
+{
+  "prompt": "我带着 Token 来了！"
+}
+
+###注册
+POST {{baseUrl}}/register
+Content-Type: application/json
+
+{
+  "Username": "admin",
+  "Password": "123456"
+}
+
+###登录
+POST {{baseUrl}}/login
+Content-Type: application/json
+
+{
+  "Username": "admin",
+  "Password": "123456"
+}
+###AIzaSyD2b2DfxaOZI0fs-AjhJgNvHX4J9e1gkFQ
+###登出
+POST {{baseUrl}}/logout
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwibmFtZSI6ImFkbWluMSIsImp0aSI6ImIyODYwMjBkLTc2OGYtNDRhOS1iMTc2LTQzZWRjNTc2ZWNiMiIsIm5iZiI6MTc1MjExNDg3NywiZXhwIjoxNzUyMTE4NDc3LCJpYXQiOjE3NTIxMTQ4NzcsImlzcyI6Ik15QWlDaGF0QXBwIiwiYXVkIjoiTXlBaUNoYXRBcHBVc2VycyJ9.yiDtVeBFVztYAsDT0biuadgkM5FgHPeAUDQJta985kM
+
+
+###获取用户信息
+GET {{baseUrl}}/getInfo
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwibmFtZSI6ImFkbWluMSIsImp0aSI6IjY3ZDNiOTg5LTE2ZDQtNDFlZi04Y2QxLTU4YTVkMmUyZTRkOCIsIm5iZiI6MTc1MjMxMjI4OCwiZXhwIjoxNzUyMzE1ODg4LCJpYXQiOjE3NTIzMTIyODgsImlzcyI6Ik15QWlDaGF0QXBwIiwiYXVkIjoiTXlBaUNoYXRBcHBVc2VycyJ9.PVZRc7FCv4zR7L7OWNuwQ7TkY7FSGzlg_X49o7LzyBc
+
+### 查询历史记录
+GET {{baseUrl}}/history
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzIiwibmFtZSI6ImFkbWluMSIsImp0aSI6IjY3ZDNiOTg5LTE2ZDQtNDFlZi04Y2QxLTU4YTVkMmUyZTRkOCIsIm5iZiI6MTc1MjMxMjI4OCwiZXhwIjoxNzUyMzE1ODg4LCJpYXQiOjE3NTIzMTIyODgsImlzcyI6Ik15QWlDaGF0QXBwIiwiYXVkIjoiTXlBaUNoYXRBcHBVc2VycyJ9.PVZRc7FCv4zR7L7OWNuwQ7TkY7FSGzlg_X49o7LzyBc
+
+### 测试切片
+POST https://api.deepseek.com/v1/embeddings
+Authorization: sk-58cac446df904d3291a36d084f7a4637
+Content-Type: application/json
+
+{
+  "model": "deepseek-ai/deepseek-embeddings",
+  "input": [
+    "测试一下DeepSeek嵌入功能"
+  ]
+}
+
+
+
+
+
+
+
